@@ -13,8 +13,6 @@
 Email:    admin@mail.com
 Password: password
 
-**Project Folder should not be changed from "ecommerce-website" to others
-without making changes in the code**
 
 
 
